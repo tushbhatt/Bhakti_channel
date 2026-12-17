@@ -1,0 +1,62 @@
+[
+ {
+  "id": "shabari",
+  "title": "शबरी की प्रतीक्षा",
+  "source": "Valmiki Ramayana, Aranya Kanda, sarga 74",
+  "kids": true
+ },
+ {
+  "id": "hanuman-leap",
+  "title": "हनुमान जी की समुद्र लाँघने की छलाँग",
+  "source": "Valmiki Ramayana, Sundara Kanda, sarga 1",
+  "kids": true
+ },
+ {
+  "id": "dhruva",
+  "title": "बालक ध्रुव की तपस्या",
+  "source": "Bhagavata Purana, Skandha 4, adhyaya 8-9",
+  "kids": true
+ },
+ {
+  "id": "gajendra",
+  "title": "गजेन्द्र मोक्ष",
+  "source": "Bhagavata Purana, Skandha 8, adhyaya 2-4",
+  "kids": true
+ },
+ {
+  "id": "govardhan",
+  "title": "गोवर्धन धारण",
+  "source": "Bhagavata Purana, Skandha 10, adhyaya 25",
+  "kids": true
+ },
+ {
+  "id": "sudama",
+  "title": "कृष्ण और सुदामा की मित्रता",
+  "source": "Bhagavata Purana, Skandha 10, adhyaya 80-81",
+  "kids": true
+ },
+ {
+  "id": "savitri",
+  "title": "सावित्री का संकल्प",
+  "source": "Mahabharata, Vana Parva, Pativrata-mahatmya Parva",
+  "kids": false
+ },
+ {
+  "id": "nachiketa",
+  "title": "नचिकेता के प्रश्न",
+  "source": "Katha Upanishad, adhyaya 1",
+  "kids": false
+ },
+ {
+  "id": "devi-mahishasura",
+  "title": "देवी दुर्गा का प्राकट्य",
+  "source": "Devi Mahatmya (Markandeya Purana), adhyaya 2-3",
+  "kids": false
+ },
+ {
+  "id": "poosalar",
+  "title": "पूसलार का मन-मन्दिर",
+  "source": "Periya Puranam, Poosalar Nayanar Puranam",
+  "kids": true
+ }
+]
